@@ -1,5 +1,4 @@
  rencana konten wpu
-
 -javascript
  * ES6
  *framework javascript
@@ -7,3 +6,7 @@
 -php framework
 -interview
 -vlogs
+- Data analyst 
+- Data Scientist 
+- Mechine Learning 
+- Deep Learning 
