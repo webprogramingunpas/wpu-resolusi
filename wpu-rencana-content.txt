@@ -10,3 +10,4 @@
 - Data Scientist 
 - Mechine Learning 
 - Deep Learning 
+- Sekian
